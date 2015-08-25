@@ -9,4 +9,6 @@
 - on My Profile move Save and Sign out to Action-bar as action items.
 
 **Implementation**
-
+- Rename project directory in GitHub to BloodDonor from ParseStarterProject
+- Please do the same with package!
+- Update .gitignore to ignore all /build directory.
